@@ -1,0 +1,15 @@
+{
+  "format": "mdl-editorial-v1",
+  "facts": [
+    {
+      "id": "f-jupiter-rotation",
+      "title": "木星の一日は約10時間",
+      "body": "太陽系最大の惑星である木星は約9.9時間で自転します。",
+      "sourceName": "NASA",
+      "sourceUrl": "https://science.nasa.gov/jupiter/jupiter-facts/"
+    }
+  ],
+  "events": [],
+  "books": [],
+  "articles": []
+}
