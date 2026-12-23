@@ -42,6 +42,13 @@
       "body": "かつて1秒は地球の自転を基準に定められていました。しかし自転速度はわずかに変動するため、1967年に原子を基準とする定義が採用されました。現在の1秒は、セシウム133原子の特定の遷移に対応する電磁波が91億9263万1770回振動する時間です。",
       "sourceName": "米国国立標準技術研究所（NIST）",
       "sourceUrl": "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-second"
+    },
+    {
+      "id": "f-roman-concrete-self-healing",
+      "title": "古代ローマのコンクリートはひびを修復する",
+      "body": "古代ローマの建造物には、約2000年を経ても残るものがあります。MITの研究によると、石灰と火山灰などを混ぜる製法で生じた石灰の粒が、ひび割れに水が入ると溶け出し、隙間を埋める働きを持つことが、長寿命の一因と考えられています。",
+      "sourceName": "マサチューセッツ工科大学（MIT）",
+      "sourceUrl": "https://news.mit.edu/2025/pompeii-offers-insights-ancient-roman-building-technology-1209"
     }
   ],
   "events": [],
