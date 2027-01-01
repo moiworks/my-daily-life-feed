@@ -91,6 +91,13 @@
       "body": "古代ローマのモザイクガラスは、色の異なる細いガラス棒を束ねて一体化し、輪切りにすることで同じ模様を何枚も作る技法です。その断片を組み合わせると、花や同心円の模様が器の表面いっぱいに広がります。",
       "sourceName": "スミソニアン・アメリカ美術館",
       "sourceUrl": "https://americanart.si.edu/artwork/mosaic-glass-patella-cup-31489"
+    },
+    {
+      "id": "f-leap-second-japan",
+      "title": "午前8時59分60秒が存在する日",
+      "body": "地球の自転は一定ではないため、原子時計との時刻のずれを補う「うるう秒」が設けられました。1秒を追加する場合、日本では午前8時59分60秒という珍しい時刻が現れます。2027年1月1日には、この調整は行われませんでした。",
+      "sourceName": "国立天文台・情報通信研究機構",
+      "sourceUrl": "https://jjy.nict.go.jp/QandA/data/leapsec.html"
     }
   ],
   "events": [],
